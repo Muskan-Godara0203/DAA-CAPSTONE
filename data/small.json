@@ -1,0 +1,94 @@
+{
+  "capacity": 40,
+  "depot": 0,
+  "parcels": [
+    {
+      "id": 1,
+      "weight": 1,
+      "priority": 9,
+      "deadline": 1,
+      "destination": 4
+    },
+    {
+      "id": 2,
+      "weight": 7,
+      "priority": 7,
+      "deadline": 1,
+      "destination": 5
+    },
+    {
+      "id": 3,
+      "weight": 8,
+      "priority": 8,
+      "deadline": 8,
+      "destination": 5
+    },
+    {
+      "id": 4,
+      "weight": 8,
+      "priority": 6,
+      "deadline": 4,
+      "destination": 6
+    },
+    {
+      "id": 5,
+      "weight": 8,
+      "priority": 8,
+      "deadline": 5,
+      "destination": 1
+    },
+    {
+      "id": 6,
+      "weight": 14,
+      "priority": 9,
+      "deadline": 2,
+      "destination": 2
+    },
+    {
+      "id": 7,
+      "weight": 10,
+      "priority": 2,
+      "deadline": 6,
+      "destination": 6
+    },
+    {
+      "id": 8,
+      "weight": 17,
+      "priority": 7,
+      "deadline": 9,
+      "destination": 6
+    }
+  ],
+  "graph": {
+    "0": {
+      "1": 19,
+      "2": 9,
+      "3": 16,
+      "6": 16,
+      "4": 11
+    },
+    "1": {
+      "0": 19
+    },
+    "2": {
+      "0": 9,
+      "5": 8
+    },
+    "3": {
+      "0": 16,
+      "4": 16,
+      "5": 7
+    },
+    "4": {
+      "3": 16,
+      "0": 11
+    },
+    "5": {
+      "3": 7,
+      "2": 8
+    },
+    "6": {
+      "0": 16
+    }
+  }
+}
